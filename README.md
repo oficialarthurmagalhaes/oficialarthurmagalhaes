@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/oficialarthurmagalhaes">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Python+%7C+PHP+%7C+React+Native;Automatizando+o+que+se+repete" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;Python;Automatizando+o+que+se+repete" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,7 +20,6 @@ Sou estudante de **Sistemas de Informação** e já atuo na área de **Tecnologi
 
 - 🐍 Uso **Python** para automatizar tarefas e consumir APIs
 - 🌐 Desenvolvo sites e sistemas web com **PHP, MySQL e JavaScript**
-- 📱 Tenho experiência com mobile em **React Native + Expo**
 - 🤖 Tenho interesse em **Inteligência Artificial** aplicada a problemas reais
 
 ### 🛠️ Tecnologias
@@ -51,5 +50,3 @@ Sou estudante de **Sistemas de Informação** e já atuo na área de **Tecnologi
 ### 📫 Vamos conversar?
 
 Quer trocar uma ideia sobre tecnologia ou algum projeto? **Me chama no [LinkedIn](https://www.linkedin.com/in/arthurdasilvamagalhaes) ou por [e-mail](mailto:oficialarthurmagalhaes@gmail.com)**.
-
-<p align="center"><i>"Se uma tarefa se repete todo dia, ela merece um código."</i></p>
